@@ -1,0 +1,77 @@
+{
+  "NextAccountNumber": 1003,
+  "Accounts": [
+    {
+      "AccountNumber": 1001,
+      "CustomerName": "Atharv Iyengar",
+      "PhoneNumber": "9876543210",
+      "AccountType": "Savings",
+      "Balance": 3000,
+      "CreatedAt": "2026-12-14T17:49:33.6699155+05:30"
+    },
+    {
+      "AccountNumber": 1002,
+      "CustomerName": "priya sharma",
+      "PhoneNumber": "9123456087",
+      "AccountType": "Current",
+      "Balance": 4500,
+      "CreatedAt": "2026-12-14T17:50:11.6192152+05:30"
+    }
+  ],
+  "Transactions": [
+    {
+      "TransactionId": "TXN-8DE66BB7",
+      "AccountNumber": 1001,
+      "Type": "Initial Deposit",
+      "Amount": 5000,
+      "BalanceAfter": 5000,
+      "Date": "2026-12-14T17:49:33.6779844+05:30",
+      "Description": "Account opened (Savings)"
+    },
+    {
+      "TransactionId": "TXN-570A49F4",
+      "AccountNumber": 1002,
+      "Type": "Initial Deposit",
+      "Amount": 3000,
+      "BalanceAfter": 3000,
+      "Date": "2026-12-14T17:50:11.6194648+05:30",
+      "Description": "Account opened (Current)"
+    },
+    {
+      "TransactionId": "TXN-1444702F",
+      "AccountNumber": 1001,
+      "Type": "Deposit",
+      "Amount": 1500,
+      "BalanceAfter": 6500,
+      "Date": "2026-12-14T17:51:40.3713563+05:30",
+      "Description": "Cash deposit"
+    },
+    {
+      "TransactionId": "TXN-D429477E",
+      "AccountNumber": 1001,
+      "Type": "Withdrawal",
+      "Amount": 2000,
+      "BalanceAfter": 4500,
+      "Date": "2026-12-14T17:52:35.1489587+05:30",
+      "Description": "Cash withdrawal"
+    },
+    {
+      "TransactionId": "TXN-2F36FFE3",
+      "AccountNumber": 1001,
+      "Type": "Transfer Out",
+      "Amount": 1500,
+      "BalanceAfter": 3000,
+      "Date": "2026-12-14T17:53:02.4533922+05:30",
+      "Description": "Transferred to A/C 1002 (priya sharma)"
+    },
+    {
+      "TransactionId": "TXN-2ED2DD2D",
+      "AccountNumber": 1002,
+      "Type": "Transfer In",
+      "Amount": 1500,
+      "BalanceAfter": 4500,
+      "Date": "2026-12-14T17:53:02.4533962+05:30",
+      "Description": "Received from A/C 1001 (Atharv Iyengar)"
+    }
+  ]
+}
